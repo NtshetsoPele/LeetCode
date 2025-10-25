@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeetCode - Remove Element - 27", "LeetCode - Remove Element - 27\LeetCode - Remove Element - 27.csproj", "{13D781E8-7F3B-43DE-8462-69846DE14A08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeetCode - Remove Element - 27.UnitTests", "LeetCode - Remove Element - 27.UnitTests\LeetCode - Remove Element - 27.UnitTests.csproj", "{F09E76A6-CB26-43D2-AD3B-52EE0ACA5D9E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13D781E8-7F3B-43DE-8462-69846DE14A08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13D781E8-7F3B-43DE-8462-69846DE14A08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13D781E8-7F3B-43DE-8462-69846DE14A08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13D781E8-7F3B-43DE-8462-69846DE14A08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F09E76A6-CB26-43D2-AD3B-52EE0ACA5D9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F09E76A6-CB26-43D2-AD3B-52EE0ACA5D9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F09E76A6-CB26-43D2-AD3B-52EE0ACA5D9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F09E76A6-CB26-43D2-AD3B-52EE0ACA5D9E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF724B0C-3C7F-4C94-9BDE-4D0358469FD4}
+	EndGlobalSection
+EndGlobal

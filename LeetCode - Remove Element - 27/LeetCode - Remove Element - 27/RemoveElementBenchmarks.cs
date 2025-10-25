@@ -11,7 +11,7 @@ public class RemoveElementBenchmarks
     {
         _nums =
             Enumerable
-                .Range(0, 10_000_000)
+                .Range(0, 1_000_000)
                 .Select(_ => Random.Shared.Next(0, 11))
                 .ToArray();
         _val = 5;
